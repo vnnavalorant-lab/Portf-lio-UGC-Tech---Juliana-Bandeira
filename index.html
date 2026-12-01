@@ -1,0 +1,142 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Juliana Bandeira – UGC Creator</title>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;900&amp;family=DM+Sans:wght@400;500;700&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FFF6EA;--ink:#5A0010;--pink:#F5B8C4;--yel:#FADF98;--card:#fff;--soft:#8a5a63;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2a0a10;--ink:#FFE9EE;--card:#3b141c;--soft:#d9aab4;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#2a0a10;--ink:#FFE9EE;--card:#3b141c;--soft:#d9aab4;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 'DM Sans',system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:'Unbounded','Arial Black',sans-serif;font-weight:900;margin:0;line-height:1}
+.pt{color:var(--soft);font-size:.85rem;font-style:italic;display:block;margin-top:.3rem}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;display:flex;gap:1rem;align-items:center;padding:.8rem 5vw;background:var(--bg);border-bottom:1px solid var(--ink);font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+nav .links{display:flex;gap:1rem;overflow-x:auto;flex:1;white-space:nowrap}nav a{color:var(--ink);text-decoration:none}nav a:hover{text-decoration:underline}
+.soc a{font-weight:700}
+section{padding:4.5rem 5vw;position:relative}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:2rem;align-items:center;min-height:82vh;overflow:hidden}
+.hero:before{content:"";position:absolute;right:-12vw;top:-10vw;width:48vw;height:48vw;background:var(--pink);border-radius:50%;z-index:0}
+.hero>*{position:relative;z-index:1}
+.hero h1{font-size:clamp(2.6rem,8vw,6.5rem)}
+.pill{display:inline-block;background:var(--pink);color:#5A0010;border-radius:99px;padding:.7rem 2rem;font:900 1.2rem 'Unbounded',sans-serif;margin:1rem 0 .5rem}
+.pill.y{background:var(--yel);transform:rotate(-4deg);font-size:.8rem;padding:.6rem 1.4rem;display:block;width:max-content;color:#5A0010}
+.btn{display:inline-block;border:2px solid var(--ink);background:var(--ink);color:var(--bg);padding:.8rem 1.5rem;border-radius:99px;font-weight:700;text-decoration:none;cursor:pointer;font-size:.9rem;transition:transform .2s}
+.btn.o{background:transparent;color:var(--ink)}.btn:hover{transform:translateY(-3px) rotate(-1deg)}
+.collage{position:relative;height:min(60vw,430px)}
+.frame{position:absolute;background:#fff;padding:10px 10px 28px;box-shadow:0 8px 24px #5a001022;overflow:hidden}
+.frame div,.frame img{width:100%;height:100%;object-fit:cover;display:grid;place-items:center;background:var(--yel);color:#5A0010;font-size:.75rem;text-align:center}
+.f1{width:78%;height:65%;right:0;top:0;transform:rotate(6deg)}.f2{width:36%;height:48%;left:2%;bottom:0;transform:rotate(-7deg)}
+.deco{position:absolute;font-size:2rem;color:var(--ink);animation:fl 4s ease-in-out infinite}@keyframes fl{50%{transform:translateY(-8px) rotate(8deg)}}
+.rv{opacity:0;transform:translateY(20px);transition:.7s}.rv.in{opacity:1;transform:none}
+h2{font-size:clamp(1.8rem,5vw,3.2rem);margin-bottom:.4rem}.head{margin-bottom:2rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.2rem}
+.vid{background:var(--card);padding:.6rem .6rem 1rem;border-radius:6px;box-shadow:0 4px 14px #5a001014;cursor:pointer;border:0;text-align:left;color:var(--ink);font:inherit;transition:transform .25s}
+.vid:nth-child(odd){transform:rotate(-1.2deg)}.vid:nth-child(even){transform:rotate(1.2deg)}.vid:hover{transform:rotate(0) scale(1.03)}
+.th{aspect-ratio:9/12;background:linear-gradient(135deg,var(--pink),var(--yel));background-size:cover;background-position:center;display:grid;place-items:center;border-radius:4px;position:relative}
+.play{width:54px;height:54px;border-radius:50%;background:#fff;color:#5A0010;display:grid;place-items:center;font-size:1.2rem}
+.tag{display:inline-block;background:var(--yel);color:#5A0010;border-radius:99px;font-size:.68rem;font-weight:700;padding:.1rem .6rem;margin:.5rem .3rem 0 0}
+.vid b{display:block;margin-top:.5rem}
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.5rem}.chip{border:2px solid var(--ink);background:none;color:var(--ink);border-radius:99px;padding:.4rem 1rem;font-weight:700;cursor:pointer}.chip.on{background:var(--ink);color:var(--bg)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.band{background:var(--pink);color:#5A0010}.band .pt{color:#7a3a46}.band .vid{color:#5A0010}.band .btn{background:#5A0010;color:#FFF6EA;border-color:#5A0010}
+.card{background:var(--card);padding:1.4rem;border-radius:8px;border:1px solid var(--ink)}.card h3{font-size:1.05rem;margin-bottom:.5rem}.card p{margin:.3rem 0}
+.empty{opacity:.7;font-style:italic}
+#modal{position:fixed;inset:0;background:#2a0a10cc;display:none;place-items:center;z-index:50;padding:1rem}#modal.on{display:grid}
+.mb{background:var(--bg);max-width:480px;width:100%;padding:1rem;border-radius:10px;max-height:92vh;overflow:auto}
+.mb video,.mb iframe{width:100%;aspect-ratio:9/16;max-height:65vh;border:0;border-radius:6px;background:#000}
+footer{text-align:center;padding:2rem;font-size:.8rem;color:var(--soft)}
+#adm{position:fixed;right:0;top:0;bottom:0;width:min(420px,100%);background:var(--card);color:var(--ink);z-index:60;transform:translateX(100%);transition:.3s;overflow:auto;padding:1.2rem;border-left:2px solid var(--ink)}#adm.on{transform:none}
+#adm input,#adm select,#adm textarea{width:100%;padding:.5rem;margin:.2rem 0 .6rem;border:1px solid var(--ink);border-radius:6px;background:var(--bg);color:var(--ink);font:inherit}
+#adm h4{margin:1rem 0 .3rem}#adm .row{display:flex;justify-content:space-between;gap:.5rem;font-size:.85rem;padding:.3rem 0;border-bottom:1px dashed var(--soft)}
+#adm .btn{padding:.4rem .9rem;font-size:.8rem}
+#fab{position:fixed;right:max(12px,env(safe-area-inset-right,0px));bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:30;font-size:.75rem}
+@media(max-width:800px){.hero,.two{grid-template-columns:1fr}.collage{height:360px}nav .soc{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+body{background-image:radial-gradient(rgba(138,90,99,.25) 1px,transparent 1px);background-size:22px 22px}
+nav,.tag,.chip,.btn,.status,.ui{font-family:'JetBrains Mono',ui-monospace,monospace}
+.btn{box-shadow:3px 3px 0 var(--pink)}.btn.o{box-shadow:3px 3px 0 var(--yel)}
+.tag{border:1px solid #5A0010}.tag:before{content:"#"}
+.frame{padding:24px 10px 28px;border-radius:8px;border:2px solid var(--ink)}.frame:before{content:"\25CF \25CF \25CF";position:absolute;top:3px;left:10px;font-size:.55rem;letter-spacing:3px;color:#d98a9b;z-index:1}
+.vid .th{border-radius:20px;border:4px solid var(--ink);overflow:hidden}.th:before{content:"";position:absolute;top:8px;width:42px;height:7px;border-radius:9px;background:var(--ink)}
+.th:after{content:"\25CF REC";position:absolute;left:10px;bottom:10px;font:700 .6rem 'JetBrains Mono',monospace;color:#5A0010;background:#fff;padding:2px 8px;border-radius:9px}
+.status{display:inline-block;font-size:.72rem;font-weight:700;border:1.5px solid var(--ink);border-radius:99px;padding:.25rem .9rem;margin-bottom:1rem;background:var(--card)}.status i{font-style:normal;color:#e0507a;animation:bl 1.4s infinite}@keyframes bl{50%{opacity:.25}}
+.ui{position:absolute;background:var(--card);border:1.5px solid var(--ink);border-radius:10px;padding:.3rem .7rem;font-size:.72rem;font-weight:700;box-shadow:3px 3px 0 var(--ink);animation:fl 5s ease-in-out infinite;z-index:3}
+.head:before,.two>div:first-child:before{content:"~/ section";font:500 .72rem 'JetBrains Mono',monospace;color:var(--soft);display:block;margin-bottom:.6rem}
+.card{border-radius:12px;box-shadow:4px 4px 0 var(--ink)}.card h3:before{content:"</> ";color:var(--soft);font-family:'JetBrains Mono',monospace}
+</style></head><body>
+<nav><b>J. BANDEIRA</b><div class="links"><a href="#works">Works</a><a href="#tech">UGC Tech</a><a href="#canvas">Tech Canvas</a><a href="#portfolio">Videos</a><a href="#formats">Formats</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></div><div class="soc"><a id="nIg" target="_blank" rel="noopener">Instagram</a> · <a id="nTt" target="_blank" rel="noopener">TikTok</a></div></nav>
+
+<section class="hero" id="top">
+<div><span class="status"><i>●</i> OPEN FOR COLLABS · aberta a parcerias</span><h1>UGC<br>CREATOR</h1><span class="pill">Juliana Bandeira</span><span class="pill y">UGC TECH<br>UGC TECH CANVAS</span>
+<p id="heroEn" style="max-width:480px;margin-top:1.2rem"></p><span class="pt" id="heroPt"></span>
+<p style="margin-top:1.4rem"><a class="btn" href="#works">VIEW MY WORK</a> <a class="btn o" href="#contact">CONTACT ME</a></p></div>
+<div class="collage"><div class="frame f1"><div id="ph1">+ Add photo in Admin<br>Adicione uma foto</div></div><div class="frame f2"><div id="ph2">+ Photo</div></div>
+<span class="deco" style="left:6%;top:4%">♡</span><span class="ui" style="left:30%;top:2%">● REC</span><span class="ui" style="right:2%;top:70%;animation-delay:1.5s">#UGCTech</span><span class="ui" style="left:42%;bottom:6%;animation-delay:.8s">▶ Tech Canvas</span><span class="deco" style="right:-2%;bottom:8%;animation-delay:1s">★</span></div>
+</section>
+
+<section id="works" class="rv"><div class="head"><h2>SELECTED WORKS</h2><span class="pt">Trabalhos em destaque</span></div><div class="grid" id="gFeat"></div></section>
+
+<section id="tech" class="band rv"><div class="two"><div><h2>UGC TECH</h2><span class="pt">Conteúdo UGC para tecnologia</span>
+<p>UGC Tech is real-person content that shows how an app, software, gadget or digital platform fits into everyday life: demos, first impressions, tutorials and “how I use it” videos.</p><span class="pt">UGC Tech é conteúdo feito por uma pessoa real que mostra como um app, software, gadget ou plataforma funciona no dia a dia: demonstrações, primeiras impressões, tutoriais e “como eu uso”.</span><h3 style="font-size:1rem;margin:1.4rem 0 .4rem">WHY IT WORKS FOR BRANDS</h3><span class="pt" style="margin:0 0 .6rem">Por que funciona para as marcas</span><ul style="padding-left:1.1rem;margin:0"><li style="margin-bottom:.6rem"><b>Makes tech easy to understand.</b> Features become a clear, simple demo.<span class="pt">Deixa a tecnologia fácil de entender.</span></li><li style="margin-bottom:.6rem"><b>Builds trust.</b> A real person using the product feels like a recommendation, not an ad.<span class="pt">Gera confiança: parece indicação, não propaganda.</span></li><li style="margin-bottom:.6rem"><b>Shows the product in action.</b> Helps people picture themselves using it.<span class="pt">Mostra o produto em uso.</span></li><li><b>Ready for social and ads.</b> Vertical videos made for TikTok, Reels and paid campaigns.<span class="pt">Pronto para redes sociais e anúncios.</span></li></ul></div><div class="grid" id="gTech" style="grid-template-columns:repeat(auto-fill,minmax(150px,1fr))"></div></div></section>
+
+<section id="canvas" class="rv"><div class="two"><div><h2>UGC TECH CANVAS</h2><span class="pt">Conteúdo visual criativo para marcas e produtos digitais</span>
+<p>UGC Tech Canvas is creative, visually led content for digital products and brands. Aesthetics, storytelling and presentation make a product feel desirable, not just useful.</p><span class="pt">UGC Tech Canvas é conteúdo criativo e visual para produtos digitais e marcas. Estética, narrativa e apresentação fazem o produto parecer desejável, não só útil.</span><h3 style="font-size:1rem;margin:1.4rem 0 .4rem">WHY IT WORKS FOR BRANDS</h3><span class="pt" style="margin:0 0 .6rem">Por que funciona para as marcas</span><ul style="padding-left:1.1rem;margin:0"><li style="margin-bottom:.6rem"><b>Stands out in the feed.</b> Distinctive visuals that make people stop scrolling.<span class="pt">Se destaca no feed.</span></li><li style="margin-bottom:.6rem"><b>Gives the brand a mood.</b> Communicates style and personality, not just features.<span class="pt">Dá um clima e uma personalidade à marca.</span></li><li style="margin-bottom:.6rem"><b>Tells a story.</b> Context and emotion around the product.<span class="pt">Conta uma história sobre o produto.</span></li><li><b>Flexible for campaigns.</b> Launches, app promos and brand moodboards.<span class="pt">Flexível para lançamentos, divulgação de apps e campanhas.</span></li></ul></div><div class="grid" id="gCanvas" style="grid-template-columns:repeat(auto-fill,minmax(150px,1fr))"></div></div></section>
+
+<section id="portfolio" class="rv"><div class="head"><h2>VIDEO PORTFOLIO</h2><span class="pt">Portfólio de vídeos</span></div>
+<div class="filters" id="fl"></div><div class="grid" id="gAll"></div></section>
+
+<section id="formats" class="band rv"><div class="head"><h2>CONTENT FORMATS</h2><span class="pt">Formatos de conteúdo</span></div><div class="grid" id="gFmt"></div></section>
+<section id="services" class="rv"><div class="head"><h2>SERVICES</h2><span class="pt">Serviços disponíveis</span></div><div class="grid" id="gSrv"></div></section>
+
+<section id="about" class="band rv"><div class="two"><div><h2>ABOUT ME</h2><span class="pt">Sobre mim</span></div><div><p id="abEn"></p><span class="pt" id="abPt"></span></div></div></section>
+
+<section id="contact" class="rv" style="text-align:center"><h2>LET’S WORK TOGETHER</h2><span class="pt">Vamos trabalhar juntas</span>
+<p style="margin-top:1.5rem"><a class="btn" id="cMail">EMAIL ME</a></p><p><a id="cIg" target="_blank" rel="noopener" class="btn o">Instagram</a> <a id="cTt" target="_blank" rel="noopener" class="btn o">TikTok</a></p></section>
+<footer>© Juliana Bandeira · UGC Creator</footer>
+
+<div id="modal"><div class="mb"><div id="mc"></div><p><button class="btn o" onclick="closeM()">Close / Fechar</button></p></div></div>
+<script>
+const CFG={sheet:''};
+const S={site:{email:'',ig:'',tt:'',he:'Tech and digital-product content that feels real, clear and made to convert. [edit in the sheet]',hp:'Conteúdo para tecnologia e produtos digitais, com cara de gente real. [edite na planilha]',ae:'[Edit in the sheet] A short note about my work, specialties and creative approach.',ap:'[Edite na planilha] Um texto curto sobre meu trabalho, especialidades e abordagem criativa.'},p1:'',p2:'',
+videos:[{t:'Sample video 1 (replace me)',c:'UGC Tech',l:'English',u:'',d:'Placeholder',f:1,th:''},{t:'Sample video 2 (replace me)',c:'UGC Tech Canvas',l:'Português',u:'',d:'Placeholder',f:1,th:''}],
+fmts:[{n:'App Demo',p:'Demonstração de app',d:'[Placeholder] Screen-recording + voiceover.',s:'UGC Tech'},{n:'Visual Storytelling',p:'Narrativa visual',d:'[Placeholder] Creative, aesthetic-led video.',s:'UGC Tech Canvas'}],
+srv:[{n:'Single Video',d:'[Placeholder]',v:1,dur:'',s:'UGC Tech',pr:'',show:false}]};
+const $=id=>document.getElementById(id),esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const safe=u=>/^https?:\/\//i.test(u||'')?u:'';
+const yt=u=>{const m=(u||'').match(/(?:youtu\.be\/|v=|shorts\/)([\w-]{11})/);return m?'https://img.youtube.com/vi/'+m[1]+'/hqdefault.jpg':''};
+let flt={c:'All',l:'All'};
+function csv(t){const r=[];let w=[],c='',q=false;for(let i=0;i<t.length;i++){const h=t[i];if(q){if(h=='"'){if(t[i+1]=='"'){c+='"';i++}else q=false}else c+=h}else if(h=='"')q=true;else if(h==','){w.push(c);c=''}else if(h=='\n'||h=='\r'){if(h=='\r'&&t[i+1]=='\n')i++;w.push(c);r.push(w);w=[];c=''}else c+=h}if(c||w.length){w.push(c);r.push(w)}return r}
+function apply(rows){const h=rows[0].map(x=>x.trim().toLowerCase()),V=[],F=[],P=[];
+rows.slice(1).map(r=>{const x={};h.forEach((k,i)=>x[k]=(r[i]||'').trim());return x}).filter(x=>x.tipo).forEach(x=>{const t=x.tipo.toLowerCase();
+if(t=='site'){const k=x.titulo.toLowerCase(),v=x.descricao;if(!v)return;const m={email:'email',instagram:'ig',tiktok:'tt',hero_en:'he',hero_pt:'hp',about_en:'ae',about_pt:'ap'};if(m[k])S.site[m[k]]=v;if(k=='foto1')S.p1=v;if(k=='foto2')S.p2=v}
+else if(t=='video')V.push({t:x.titulo,c:/canvas/i.test(x.categoria)?'UGC Tech Canvas':'UGC Tech',l:/^p/i.test(x.idioma)?'Português':'English',u:x.link,th:x.capa,f:/^(sim|s|yes|y|1|x)/i.test(x.destaque)?1:0,d:x.descricao});
+else if(t=='formato')F.push({n:x.titulo,p:x.idioma,s:x.categoria,d:x.descricao});
+else if(t=='servico')P.push({n:x.titulo,s:x.categoria,d:x.descricao,v:x.qtd||'—',dur:x.duracao,pr:x.preco,show:!!x.preco})});
+if(V.length)S.videos=V;if(F.length)S.fmts=F;if(P.length)S.srv=P}
+function card(v,i){const th=safe(v.th)||yt(v.u);return `<button class="vid" onclick="openV(${i})"><div class="th" style="${th?`background-image:url('${encodeURI(th).replace(/'/g,'%27')}')`:''}"><span class="play">▶</span></div><b>${esc(v.t)}</b><span class="tag">${esc(v.c)}</span><span class="tag">${esc(v.l)}</span></button>`}
+function list(el,f){const h=S.videos.map((v,i)=>f(v)?card(v,i):'').join('');$(el).innerHTML=h||'<p class="empty">No videos yet · Sem vídeos ainda</p>'}
+function render(){const s=S.site;
+$('heroEn').textContent=s.he;$('heroPt').textContent=s.hp;$('abEn').textContent=s.ae;$('abPt').textContent=s.ap;
+[['nIg','cIg',s.ig],['nTt','cTt',s.tt]].forEach(([a,b,u])=>[a,b].forEach(id=>{const e=$(id);if(safe(u)){e.href=u;e.onclick=null}else{e.removeAttribute('href');e.onclick=ev=>{ev.preventDefault()}}}));
+$('cMail').href=s.email?'mailto:'+encodeURI(s.email):'#';
+[['ph1',S.p1],['ph2',S.p2]].forEach(([id,u])=>{if(safe(u))$(id).outerHTML=`<img id="${id}" src="${esc(u)}" alt="Juliana Bandeira">`});
+list('gFeat',v=>v.f);list('gTech',v=>v.c=='UGC Tech');list('gCanvas',v=>v.c!='UGC Tech');
+$('fl').innerHTML=[['c','All'],['c','UGC Tech'],['c','UGC Tech Canvas'],['l','English'],['l','Português']].map(([k,x])=>`<button class="chip ${(flt[k]==x)?'on':''}" onclick="setF('${k}','${x}')">${x}</button>`).join('');
+list('gAll',v=>(flt.c=='All'||v.c==flt.c)&&(flt.l=='All'||v.l==flt.l));
+$('gFmt').innerHTML=S.fmts.map(f=>`<div class="card"><h3>${esc(f.n)}</h3><span class="pt">${esc(f.p)}</span><p>${esc(f.d)}</p><span class="tag">${esc(f.s)}</span></div>`).join('');
+$('gSrv').innerHTML=S.srv.map(f=>`<div class="card"><h3>${esc(f.n)}</h3><p>${esc(f.d)}</p><p><b>Videos:</b> ${esc(f.v)} · <b>Duration:</b> ${esc(f.dur||'—')}</p><span class="tag">${esc(f.s)}</span>${f.show&&f.pr?`<p><b>${esc(f.pr)}</b></p>`:''}</div>`).join('')}
+function setF(k,x){if(x=='All'){flt={c:'All',l:'All'}}else flt[k]=x;render()}
+function openV(i){const v=S.videos[i],u=safe(v.u);let h='';
+if(!u)h='<p class="empty">Video coming soon · Vídeo em breve</p>';
+else if(/\.(mp4|webm|mov)(\?|$)/i.test(u))h=`<video src="${esc(u)}" controls autoplay playsinline></video>`;
+else{const m=u.match(/(?:youtu\.be\/|v=|shorts\/)([\w-]{11})/),vm=u.match(/vimeo\.com\/(\d+)/);
+if(m)h=`<iframe src="https://www.youtube.com/embed/${m[1]}?autoplay=1" allow="autoplay;fullscreen" allowfullscreen></iframe>`;
+else if(vm)h=`<iframe src="https://player.vimeo.com/video/${vm[1]}?autoplay=1" allow="autoplay;fullscreen" allowfullscreen></iframe>`}
+if(u)h+=`<p><a class="btn o" href="${esc(u)}" target="_blank" rel="noopener">Open video ↗</a></p>`;
+$('mc').innerHTML=`<h3 style="font-size:1.1rem;margin-bottom:.6rem">${esc(v.t)}</h3>${h}<p>${esc(v.d)}</p>`;$('modal').classList.add('on')}
+function closeM(){$('mc').innerHTML='';$('modal').classList.remove('on')}
+$('modal').onclick=e=>{if(e.target.id=='modal')closeM()};document.onkeydown=e=>{if(e.key=='Escape')closeM()};
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.08});document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+render();
+if(CFG.sheet)fetch(CFG.sheet+(CFG.sheet.includes('?')?'&':'?')+'t='+Date.now()).then(r=>r.text()).then(t=>{apply(csv(t));render()}).catch(()=>{});
+</script></body></html>
